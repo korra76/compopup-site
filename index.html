@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComPopup – COM port notifications for Windows</title>
+<meta name="description" content="A Windows tray utility that shows which COM port your USB-serial adapter got, the moment you plug it in.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header><img src="img/icon.png" alt=""> ComPopup <nav><a href="it.html" lang="it">Italiano</a></nav></header>
+
+<main>
+<section class="hero">
+  <div>
+    <h1>Plug in the cable. See the COM port.</h1>
+    <p>ComPopup shows a small popup as soon as a serial port appears or disappears, so you can stop digging through Device Manager.</p>
+    <p class="muted">For USB-serial adapters (FTDI, CP210x, CH340), CDC-ACM boards and Bluetooth serial ports. Windows 10 (1809) and Windows 11.</p>
+    <p><span class="badge">Coming soon to Microsoft Store</span></p>
+  </div>
+  <div class="shots">
+    <img class="shot" src="img/popup-en.png" width="340" height="96" alt="Popup: COM7 connected, with device name, VID, PID and serial number">
+    <img class="shot" src="img/popup-unstable-en.png" width="340" height="118" alt="Popup: COM7 disconnected, with a warning about repeated disconnects">
+  </div>
+</section>
+
+<h2>What it does</h2>
+<div class="grid">
+  <div class="card"><h3>Instant details</h3><p>Port name, device name, VID/PID and serial number.</p></div>
+  <div class="card"><h3>No polling</h3><p>It waits for Windows to report a device change and does nothing in between.</p></div>
+  <div class="card"><h3>Tray list</h3><p>All available COM ports are one click away. Copy a name to the clipboard.</p></div>
+</div>
+
+<h2>Free and Pro</h2>
+<div class="grid">
+  <div class="card"><h3>Free</h3><p class="price">€0</p>
+    <ul><li>Connect and disconnect popups</li><li>COM port list in the tray</li><li>Copy the port name</li><li>Start with Windows</li></ul></div>
+  <div class="card"><h3>Pro</h3><p class="price">€2.99 <span class="muted" style="font-size:15px">one-time</span></p>
+    <ul><li>Click the popup to open Docklight, PuTTY, Tera Term or your own command</li><li>Device profiles: custom name, program and port settings per device</li><li>Automatic opening when a device is plugged in</li><li>Event log with CSV export</li><li>Warning when a port keeps dropping (bad cable or connector)</li></ul></div>
+</div>
+<p><strong>Pro is free for 30 days</strong> from the first launch. After that, Pro features stop unless you buy them; the free features keep working. No automatic charge.</p>
+<p class="muted">Terminal programs are not included: install the one you use.</p>
+
+<h2>Your board, ready when you plug it in</h2>
+<p>Name each device and choose what it opens and with which port settings. Devices with a serial number are recognised even if the COM number changes.</p>
+<img class="shot wide" src="img/devices-en.png" width="740" height="423" alt="Device profiles window">
+
+<h2>Find bad cables</h2>
+<p>The event log shows when each port connected and dropped. Export it to CSV.</p>
+<img class="shot wide" src="img/log-en.png" width="876" height="459" alt="Event log window">
+
+<h2>Settings</h2>
+<img class="shot settings" src="img/settings-en.png" width="536" height="397" alt="ComPopup settings window: serial terminal and port settings">
+
+<h2 id="support">Support</h2>
+<p>Bugs and feature requests: <a href="https://github.com/korra76/compopup-site/issues">open an issue on GitHub</a> (a GitHub account is needed). Issues are public: do not include personal or confidential data, and check serial numbers, logs and screenshots before posting.</p>
+<p>For private questions or purchase matters, write to <a href="mailto:support@wavedge.it">support@wavedge.it</a>.</p>
+</main>
+
+<footer>
+  <p><a href="privacy.html">Privacy policy</a></p>
+  <p>WavEdge di Corrado Bosco, Via Roma 21, 22070 Senna Comasco (CO), Italy, VAT IT13907350964</p>
+  <p>Docklight, PuTTY and Tera Term belong to their respective owners. ComPopup is not affiliated with or endorsed by them.</p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComPopup – notifiche delle porte COM per Windows</title>
+<meta name="description" content="Utility per Windows che mostra quale porta COM ha preso il tuo adattatore USB-seriale, appena lo colleghi.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header><img src="img/icon.png" alt=""> ComPopup <nav><a href="index.html" lang="en">English</a></nav></header>
+
+<main>
+<section class="hero">
+  <div>
+    <h1>Colleghi il cavo. Vedi subito la COM.</h1>
+    <p>ComPopup mostra un popup appena una porta seriale compare o sparisce: non serve più aprire Gestione dispositivi.</p>
+    <p class="muted">Per adattatori USB-seriale (FTDI, CP210x, CH340), schede CDC-ACM e porte seriali Bluetooth. Windows 10 (1809) e Windows 11.</p>
+    <p><span class="badge">Presto su Microsoft Store</span></p>
+  </div>
+  <div class="shots">
+    <img class="shot" src="img/popup-it.png" width="340" height="96" alt="Popup: COM7 collegata, con nome del dispositivo, VID, PID e numero di serie">
+    <img class="shot" src="img/popup-unstable-it.png" width="340" height="118" alt="Popup: COM7 scollegata, con avviso di disconnessioni ripetute">
+  </div>
+</section>
+
+<h2>Cosa fa</h2>
+<div class="grid">
+  <div class="card"><h3>Dettagli immediati</h3><p>Nome della porta, nome del dispositivo, VID/PID e numero di serie.</p></div>
+  <div class="card"><h3>Senza polling</h3><p>Aspetta che Windows segnali un cambiamento e nel frattempo non fa nulla.</p></div>
+  <div class="card"><h3>Elenco nella tray</h3><p>Tutte le COM presenti a un clic. Copi il nome negli appunti.</p></div>
+</div>
+
+<h2>Gratis e Pro</h2>
+<div class="grid">
+  <div class="card"><h3>Gratis</h3><p class="price">0 €</p>
+    <ul><li>Popup di collegamento e scollegamento</li><li>Elenco delle COM nella tray</li><li>Copia del nome della porta</li><li>Avvio con Windows</li></ul></div>
+  <div class="card"><h3>Pro</h3><p class="price">2,99 € <span class="muted" style="font-size:15px">una tantum</span></p>
+    <ul><li>Clic sul popup per aprire Docklight, PuTTY, Tera Term o un tuo comando</li><li>Profili dispositivo: nome, programma e parametri della porta per ciascuno</li><li>Apertura automatica quando colleghi un dispositivo</li><li>Registro eventi con esportazione CSV</li><li>Avviso se una porta cade di continuo (cavo o connettore difettoso)</li></ul></div>
+</div>
+<p><strong>Pro è in prova gratuita per 30 giorni</strong> dal primo avvio. Poi le funzioni Pro si fermano, salvo acquisto; quelle gratuite continuano a funzionare. Nessun addebito automatico.</p>
+<p class="muted">I programmi terminale non sono inclusi: installa quello che usi.</p>
+
+<h2>La tua scheda, pronta appena la colleghi</h2>
+<p>Dai un nome a ogni dispositivo e scegli cosa apre e con quali parametri. I dispositivi con numero di serie vengono riconosciuti anche se cambia il numero COM.</p>
+<img class="shot wide" src="img/devices-it.png" width="740" height="423" alt="Finestra Profili dispositivo">
+
+<h2>Trova i cavi difettosi</h2>
+<p>Il registro eventi mostra quando ogni porta si è collegata o è caduta. Lo esporti in CSV.</p>
+<img class="shot wide" src="img/log-it.png" width="876" height="459" alt="Finestra Registro eventi">
+
+<h2>Impostazioni</h2>
+<img class="shot settings" src="img/settings-it.png" width="536" height="397" alt="Finestra Impostazioni di ComPopup: terminale seriale e parametri della porta">
+
+<h2 id="support">Supporto</h2>
+<p>Errori e richieste di funzioni: <a href="https://github.com/korra76/compopup-site/issues">apri una segnalazione su GitHub</a> (serve un account GitHub). Le segnalazioni sono pubbliche: non inserire dati personali o riservati e controlla numeri di serie, registri e schermate prima di pubblicarli.</p>
+<p>Per domande private o sugli acquisti scrivi a <a href="mailto:support@wavedge.it">support@wavedge.it</a>.</p>
+</main>
+
+<footer>
+  <p><a href="privacy.html#it">Informativa privacy</a></p>
+  <p>WavEdge di Corrado Bosco, Via Roma 21, 22070 Senna Comasco (CO), P.IVA 13907350964</p>
+  <p>Docklight, PuTTY e Tera Term appartengono ai rispettivi proprietari. ComPopup non è affiliato a loro né da loro approvato.</p>
+</footer>
+</div>
+</body>
+</html>
